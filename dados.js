@@ -157,5 +157,5 @@ const LINKS_CARTAO = {
      "Air Fryer",
      "Geladeira",                                                                         */
 const JA_PRESENTEADOS = [
-   "Espelho Grande para quarto", "Kit de Copos", "Kit de Panelas", "Faqueiro", "Multiprocessador", "Kit de Toalhas de Banho e Mão", "Jogo de Cama", "Air Fryer", "Porta temperos", "Furadeira", "Ventilador", "Kit de potes de vidro herméticos", "Chaleira Elétrica"
+   "Espelho Grande para quarto", "Kit de Copos", "Kit de Panelas", "Faqueiro", "Multiprocessador", "Kit de Toalhas de Banho e Mão", "Jogo de Cama", "Air Fryer", "Porta temperos", "Furadeira", "Ventilador", "Kit de potes de vidro herméticos", "Chaleira Elétrica", "Colchas de Cama"
 ];
